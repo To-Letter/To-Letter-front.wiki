@@ -40,11 +40,12 @@ To Letter Project 소개 <a id="N1"></a>
 프로젝트 설명 <a id="N2"></a>
 -----------
 + [프로젝트 설명](https://github.com/To-Letter/To-Letter-front/wiki/프로젝트)
-+ [프로젝트 - 프론트 공용 문서](https://github.com/To-Letter/To-Letter-front/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B3%B5%EC%9A%A9-%EB%AC%B8%EC%84%9C)
++ [코드 - 프론트 공용 문서(컴포넌트, 전역 상태 값, 함수, 객체 등)](https://github.com/To-Letter/To-Letter-front/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B3%B5%EC%9A%A9-%EB%AC%B8%EC%84%9C)
 
 논의점 <a id="N3"></a>
 -----------
 + [논의점](https://github.com/To-Letter/To-Letter-front/wiki/논의점)
++ [프로젝트 진행 중 생긴 과제](https://github.com/To-Letter/To-Letter-front/wiki/이론-과제)
 
 
 회의록 <a id="N4"></a>

@@ -4,14 +4,18 @@
 3. [프로젝트 설명](#N3)
 4. [Team to.Letter 규칙](#N4)
 
+<br/>
+<br/>
 
 회의록 & 논의점 <a id="N3"></a>
 -----------
-+ [회의록 - 그 주의 진행 사항을 보고하고 논의점을 이야기해요. ](https://github.com/To-Letter/To-Letter-front/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
-+ [논의점 - 그 주에 생긴 질문, 필요한 내용 컨펌, 의견 제시를 기록해두어요.](https://github.com/To-Letter/To-Letter-front/wiki/논의점)
++ [회의록 - 그 주의 진행 사항을 보고하고 논의점을 처리 ](https://github.com/To-Letter/To-Letter-front/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+    + [논의점 - 그 주에 생긴 질문, 컨펌 필요한 내용, 제시할 의견 기록](https://github.com/To-Letter/To-Letter-front/wiki/논의점)
+    + [진행 상황 브리핑 - 그 주의 작업 내용 보고](https://github.com/To-Letter/To-Letter-front/wiki/%EB%B8%8C%EB%A6%AC%ED%95%91-%EC%9E%91%EC%97%85-%EB%B6%84%EB%9F%89-%EC%9E%91%EC%84%B1-%ED%8E%98%EC%9D%B4%EC%A7%80)
 + [프로젝트 진행 중 생긴 이론 공부](https://github.com/To-Letter/To-Letter-front/wiki/이론-과제)
 
-
+<br/>
+<br/>
 
 To Letter Project 소개 <a id="N2"></a>
 -----------

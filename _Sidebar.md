@@ -2,7 +2,7 @@
 <h1>📫Team To Letter</a></h1>
  <ul>
   <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/Team-to-Letter-%EA%B7%9C%EC%B9%99">📋규칙</a></li>
-  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/To-Letter-Wiki">📑wiki</a></li>
+  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki">📑front-wiki</a></li>
   <li><a href="https://github.com/To-Letter/To-Letter-back/wiki">📑back-wiki</a></li>
   <li><A href="https://github.com/To-Letter/To-Letter-front/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8">💻project</a></li>
  </ul>

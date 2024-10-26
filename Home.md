@@ -7,7 +7,7 @@
 <br/>
 <br/>
 
-회의록 & 논의점 <a id="N3"></a>
+회의록 & 논의점 <a id="N1"></a>
 -----------
 + [회의록 - 그 주의 진행 사항을 보고하고 논의점을 처리 ](https://github.com/To-Letter/To-Letter-front/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
     + [논의점 - 그 주에 생긴 질문, 컨펌 필요한 내용, 제시할 의견 기록](https://github.com/To-Letter/To-Letter-front/wiki/논의점)

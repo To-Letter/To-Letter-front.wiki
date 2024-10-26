@@ -1,14 +1,21 @@
 ## 목록
-1. [To Letter Project 소개](#N1)
-2. [프로젝트 설명](#N2)
-3. [논의점](#N3)
-4. [회의록](#N4)
-5. [Team to.Letter 규칙](#N5)
+1. [회의록 & 논의점](#N1)
+2. [To Letter Project 소개](#N2)
+3. [프로젝트 설명](#N3)
+4. [Team to.Letter 규칙](#N4)
 
 
-To Letter Project 소개 <a id="N1"></a>
+회의록 & 논의점 <a id="N3"></a>
 -----------
-+ 나중에 readme에 들어갈 내용 미리미리 정리해둡시다~~~
++ [회의록 - 그 주의 진행 사항을 보고하고 논의점을 이야기해요. ](https://github.com/To-Letter/To-Letter-front/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
++ [논의점 - 그 주에 생긴 질문, 필요한 내용 컨펌, 의견 제시를 기록해두어요.](https://github.com/To-Letter/To-Letter-front/wiki/논의점)
++ [프로젝트 진행 중 생긴 이론 공부](https://github.com/To-Letter/To-Letter-front/wiki/이론-과제)
+
+
+
+To Letter Project 소개 <a id="N2"></a>
+-----------
++ readme에 들어갈 내용 +@
 
 + prev
   
@@ -37,21 +44,12 @@ To Letter Project 소개 <a id="N1"></a>
 |편지쓰기|~~~~~|
 
 
-프로젝트 설명 <a id="N2"></a>
+프로젝트 설명 <a id="N3"></a>
 -----------
 + [프로젝트 설명](https://github.com/To-Letter/To-Letter-front/wiki/프로젝트)
 + [코드 - 프론트 공용 문서(컴포넌트, 전역 상태 값, 함수, 객체 등)](https://github.com/To-Letter/To-Letter-front/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B3%B5%EC%9A%A9-%EB%AC%B8%EC%84%9C)
 
-논의점 <a id="N3"></a>
------------
-+ [논의점](https://github.com/To-Letter/To-Letter-front/wiki/논의점)
-+ [프로젝트 진행 중 생긴 과제](https://github.com/To-Letter/To-Letter-front/wiki/이론-과제)
 
-
-회의록 <a id="N4"></a>
------------
-+ [회의록](https://github.com/To-Letter/To-Letter-front/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
-Team to.Letter 규칙 <a id="N5"></a>
+Team to.Letter 규칙 <a id="N4"></a>
 -----------
 + [Team to.Letter 규칙](https://github.com/To-Letter/To-Letter-front/wiki/Team-to-Letter-규칙)

@@ -18,13 +18,6 @@
  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">📌회의록</a></li>
  </ul>
 
-<h1>🌳풍경</h1>
- <ul>
-  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%ED%92%8D%EA%B2%BD-%ED%98%84%EC%9E%AC-%EC%83%81%ED%99%A9">🌍풍경 현재 상황</a></li>
-  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%EA%B3%84%EC%A0%88-%EB%B3%84-%ED%92%8D%EA%B2%BD">❄️계절 별 풍경</a></li>
-  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%EB%82%A0%EC%94%A8-%EB%B3%84-%ED%92%8D%EA%B2%BD">🌤️날씨 별 풍경</a></li>
- </ul>
-
 <h1>⚙️상태 관리</h1>
  <ul>
   <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">🖥️commit convention</a></li>
@@ -34,4 +27,11 @@
 <h1>📝이론 공부</h1>
  <ul>
   <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%EC%9D%B4%EB%A1%A0-%EA%B3%BC%EC%A0%9C">🖋️이론 과제</a></li>
+ </ul>
+
+<h1>🌳풍경</h1>
+ <ul>
+  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%ED%92%8D%EA%B2%BD-%ED%98%84%EC%9E%AC-%EC%83%81%ED%99%A9">🌍풍경 현재 상황</a></li>
+  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%EA%B3%84%EC%A0%88-%EB%B3%84-%ED%92%8D%EA%B2%BD">❄️계절 별 풍경</a></li>
+  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%EB%82%A0%EC%94%A8-%EB%B3%84-%ED%92%8D%EA%B2%BD">🌤️날씨 별 풍경</a></li>
  </ul>

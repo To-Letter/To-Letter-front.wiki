@@ -10,6 +10,7 @@
 <h1>✏️논의점</h1>
  <ul>
   <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%EB%85%BC%EC%9D%98%EC%A0%90">📖논의점</a></li>
+  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/nextJS변환-전-확인">📖nextJS변환 전 확인</a></li>
  </ul>
 
 <h1>💣회의</h1>

@@ -16,7 +16,7 @@
 <h1>💣회의</h1>
  <ul>
   <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%EB%B8%8C%EB%A6%AC%ED%95%91-%EC%9E%91%EC%97%85-%EB%B6%84%EB%9F%89-%EC%9E%91%EC%84%B1-%ED%8E%98%EC%9D%B4%EC%A7%80">🖊️브리핑 및 작업 분량 작성</a></li>
- <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">🏁QA 현황</a></li>
+ <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/QA-현황">🏁 QA 현황</a></li>
  <li><a href="https://github.com/To-Letter/To-Letter-front/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">📌회의록</a></li>
  </ul>
 

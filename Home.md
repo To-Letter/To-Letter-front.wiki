@@ -31,6 +31,7 @@
 | **편지 작성** | <img src="https://github.com/user-attachments/assets/8c9f22cf-6b1c-45f0-8837-3045d9794f1b" width="600" height="300"> <br> • 연필통 클릭으로 편지쓰기 시작 <br> • 받는이 닉네임 확인 및 편지 저장 기능 |
 | **편지함** | <img src="https://github.com/user-attachments/assets/5ac38ce5-ac58-4e0c-be73-9d32008dff07" width="600" height="300"> <br> • 받은/보낸 편지 관리 <br> • 편지 검색 및 삭제 기능 |
 | **알림** | <img src="https://github.com/user-attachments/assets/4aba78b7-bf30-4237-bf37-75958b847e0b" width="400" height="200"> <img src="https://github.com/user-attachments/assets/c59d23cf-08f2-4418-b6ca-796189a786a4" width="300" height="200"> <br> • 실시간 편지 도착 알림 <br> • 책상 위 편지봉투 및 메시지 표시 |
+|**편지 삭제**|<img src="https://github.com/user-attachments/assets/6da8b58b-1547-4ba9-9851-cefde643e65e" width="600" height="300"> <br> • 편지 삭제 모달(오른쪽 아래 휴지통)에서 편지 삭제 가능|
 | **SNS** | <img src="https://github.com/user-attachments/assets/78a7a4d7-b1b7-40e2-aca5-62fe4d47dc99" width="600" height="300"> <br> • 다양한 SNS 플랫폼 공유 기능 |
 | **마이페이지** | <img src="https://github.com/user-attachments/assets/1cc9ded7-50d7-4e6c-b82a-9c2f92bd1bfd" width="600" height="300"> <br> • 침대 클릭으로 접근 <br> • 회원정보 관리 및 설정 |
 | **환경 변화** | **구현 이미지** |

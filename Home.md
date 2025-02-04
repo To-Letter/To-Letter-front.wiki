@@ -2,7 +2,7 @@
 ## 📋 목차
 1. [회의록 & 논의점](#N1)
 2. [To Letter Project 소개](#N2)
-3. [프로젝트 설명](#N3)
+3. [프론트엔드 공용 문서](#N3)
 4. [Team to.Letter 규칙](#N4)
 
 <br/>
@@ -55,7 +55,7 @@
 <br/>
 
 ## 📖 프론트엔드 문서 <a id="N3"></a>
-- [프론트엔드 문서](https://github.com/To-Letter/To-Letter-front/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B3%B5%EC%9A%A9-%EB%AC%B8%EC%84%9C)
+- [프론트엔드 공용 문서](https://github.com/To-Letter/To-Letter-front/wiki/%ED%94%84%EB%A1%A0%ED%8A%B8-%EA%B3%B5%EC%9A%A9-%EB%AC%B8%EC%84%9C)
 
 <br/>
 
